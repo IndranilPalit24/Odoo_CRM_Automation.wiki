@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><h1 data-start="145" data-end="179">🚀 Odoo CRM Automation Framework</h1>
-<p data-start="181" data-end="452">This is a <strong data-start="191" data-end="232">Java-Maven based automation framework</strong> designed to test the <a data-start="254" data-end="287" class="" rel="noopener" target="_new" href="https://www.odoo.com/">Odoo CRM</a> application. It follows best practices like <strong data-start="332" data-end="359">Page Object Model (POM)</strong>, <strong data-start="361" data-end="384">Data-Driven Testing</strong>, and integrates <strong data-start="401" data-end="417">Cucumber BDD</strong> for human-readable test scenarios.</p>
+<p data-start="181" data-end="452">This is a <strong data-start="191" data-end="232">Java-Maven based automation framework</strong> designed to test the <a data-start="254" data-end="287" class="" rel="noopener" target="_new" href="https://abc-company5.odoo.com/odoo">Odoo CRM</a> application. It follows best practices like <strong data-start="332" data-end="359">Page Object Model (POM)</strong>, <strong data-start="361" data-end="384">Data-Driven Testing</strong>, and integrates <strong data-start="401" data-end="417">Cucumber BDD</strong> for human-readable test scenarios.</p>
 <hr data-start="454" data-end="457">
 <h2 data-start="459" data-end="490">🔧 Technologies &amp; Tools Used</h2>
 <div class="_tableContainer_16hzy_1"><div tabindex="-1" class="_tableWrapper_16hzy_14 group flex w-fit flex-col-reverse">
