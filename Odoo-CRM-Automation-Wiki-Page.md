@@ -163,10 +163,3 @@ Update runner class or XML if you want to run tests via TestNG.
 ExtentReports integration is configured using extentreports-cucumber7-adapter, which provides rich HTML reporting.
 
 Reports are generated automatically under target after test execution.
-
-🔍 Notes
-Built-in support for parallel execution via Surefire plugin.
-
-Uses config.properties file to manage environment-specific variables like URL, browser, etc.
-
-Designed for scalability and easy maintenance.
